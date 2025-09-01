@@ -1,0 +1,18 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*.egg-info/
+db.sqlite3
+
+# Static build output (if you collect)
+staticfiles/
+media/
+
+# Environments
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
